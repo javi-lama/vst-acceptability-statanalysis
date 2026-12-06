@@ -1,0 +1,28 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData*
+.Ruserdata
+renv/library/
+renv/staging/
+
+# Restricted data: identifiers and quasi-identifiers (Peru, Ley 29733). Never version-controlled.
+04_data/
+
+# Kept local: literature (copyright), admin/ethics, protocol and thesis drafts,
+# superseded files, run logs (print record-level data) and fitted models
+00_literature/
+01_admin/
+02_protocol/
+08_manuscript/
+**/_archive/
+06_results/logs/
+06_results/models/
+
+# Editor / assistant / OS
+.claude/
+.vscode/
+.DS_Store
+~$*
+*.zip
+Rplots.pdf
